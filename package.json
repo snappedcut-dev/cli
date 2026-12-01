@@ -35,11 +35,11 @@
     "test": "npm run build && node --test test/*.test.mjs"
   },
   "dependencies": {
-    "@snappedcut/sdk": "^0.1.0"
+    "@snappedcut/sdk": "^0.2.0"
   },
   "devDependencies": {
-    "@types/node": "22.18.1",
-    "typescript": "5.9.3"
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
   },
   "publishConfig": {
     "access": "public",
